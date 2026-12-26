@@ -1,0 +1,32 @@
+{
+  "verdicts": {
+    "OC": [
+      "SUPPORTED (permuted-label val AUC 0.478 (99% CI [0.436, 0.520], 40 shuffles); |val - internal test| AUC 0.002; train-val gap 0.020 -> 0.002 as n grows)",
+      "real_world/overfitting_control.json"
+    ],
+    "N15": [
+      "SUPPORTED (false-block target violated in 100% of low-base-rate benchmarks unweighted vs 0% weighted; BLOCK recall 0.747 vs 0.650)",
+      "real_world/n15_base_rate_summary.csv"
+    ],
+    "N18": [
+      "SUPPORTED (max cross-corpus label-conflict rate 7.7% on 78 shared URLs: D02:train_projected vs D05:dataset_url)",
+      "real_world/n18_cross_source_consistency.csv"
+    ],
+    "N16": [
+      "NOT_SUPPORTED (label-shift-adjusted KS over 9 weeks: Spearman \u03c1(drift, AUC) = 0.83, p = 0.00827; AUC slope +0.0025/week; raw KS vs base rate \u03c1 = 0.10)",
+      "real_world/n16_summary.json"
+    ],
+    "N17": [
+      "SUPPORTED (AUC seen brands 0.996 vs unseen 0.990; \u0394 95% CI [0.005, 0.006])",
+      "real_world/n17_leave_brand_out.json"
+    ],
+    "N19": [
+      "NOT_SUPPORTED (format-only AUC >= 0.75 on 4 of 7 corpora, max 0.990; canonical view: in-corpus AUC change -0.0019, cross-corpus mean change -0.0423; selected view: raw on external validation)",
+      "real_world/n19_format_probe.csv"
+    ],
+    "N20": [
+      "SUPPORTED (leave-one-corpus-out vs single-source on 6 unseen corpora: mean AUC change +0.1051, improved on 6/6, sign-test p = 0.0156)",
+      "real_world/n20_loco.csv"
+    ]
+  }
+}

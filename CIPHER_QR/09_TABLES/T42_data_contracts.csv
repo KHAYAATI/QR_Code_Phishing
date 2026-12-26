@@ -1,0 +1,12 @@
+layer,PASS,WARN
+external:D02:test_projected,11,1
+external:D02:train_projected,11,1
+external:D05:dataset_url,12,0
+external:D06:PhiUSIIL_Phishing_URL_Dataset,9,1
+external:D12:test_projected,9,1
+external:D13:test_projected,10,0
+external:D13:train_projected,10,0
+external:D14:ebbu2017,8,2
+gold:D03,14,0
+public_qr:D15,10,0
+public_qr:D16,10,0

@@ -1,0 +1,7 @@
+format,probe,model,n_features,features,val_auc,test_auc,test_auc_lo,test_auc_hi,note
+Excel,all features,HGB,42,"file_size, sheet_count, max_rows, max_cols, total_cells, non_empty_cells …",0.9999999999999999,1.0,0.9999999999999999,1.0,
+Excel,all features,LR,42,"file_size, sheet_count, max_rows, max_cols, total_cells, non_empty_cells …",0.9999628195162076,0.9998985203468921,0.9996877003718521,0.9999916067782334,
+Excel,size & shape only,HGB,6,"file_size, sheet_count, max_rows, max_cols, total_cells, non_empty_cells",0.9994568789329086,0.9996457074993019,0.9993852438517575,0.9998320734313197,no content feature: how big / how laid out the file is
+Excel,macro & API only,HGB,21,"has_macro, macro_line_count, macro_procedure_count, macro_chr_count, macro_string_function_count, macro_arithmetic_operator_count …",0.9999805517469393,0.999991801862085,0.9999742764447025,0.9999995628978247,
+Excel,best single feature (chosen on validation),HGB,1,macro_token_count,0.9969786566862808,0.9982422749168,0.9973761198971298,0.998853019309486,macro_token_count
+Excel,"all features, permuted training labels (mean of 5)",HGB,42,,0.47010420259588415,0.4887028994819663,0.4399431004914451,0.5635323560562082,sanity: ~0.5 (lo/hi = min/max of 5)

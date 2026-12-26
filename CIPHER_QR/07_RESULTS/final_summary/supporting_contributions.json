@@ -1,0 +1,35 @@
+{
+  "C10_availability_bias": {
+    "n_patterns": 1,
+    "availability_only_auc": 0.5,
+    "status": "degenerate (single availability pattern)"
+  },
+  "C10_artificial_masking": {
+    "n_patterns": 2,
+    "availability_only_auc": 0.4856412825651303
+  },
+  "C11_decomposition_auc_for_errors": {
+    "total": 0.9026967528893781,
+    "aleatoric": 0.9112410566868465,
+    "epistemic": 0.8545129334067144,
+    "shift": 0.4387314254265272
+  },
+  "C14_distillation": {
+    "student_auc": 0.9217354709418837,
+    "student_ece": 0.04526672191783653,
+    "teacher_auc": 0.9747735470941883,
+    "params": 1059,
+    "latency_ms_per_sample": 0.0007007737739631129,
+    "size_kb": 4.13671875
+  },
+  "C17_drift_psi": {
+    "visual_score": 5.7244091507511445,
+    "alarm": {
+      "visual_score": true
+    }
+  },
+  "N4_routing": {
+    "URL_PIPELINE": 9559,
+    "TEXT_REVIEW": 428
+  }
+}

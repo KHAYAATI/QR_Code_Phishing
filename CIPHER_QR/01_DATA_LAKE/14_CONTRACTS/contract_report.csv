@@ -1,0 +1,121 @@
+layer,check,status,critical,observed,expected
+gold:D03,required_columns,PASS,False,none missing,all present
+gold:D03,min_rows,PASS,False,9987,>= 1
+gold:D03,sample_id_unique,PASS,False,0,0 duplicates
+gold:D03,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+gold:D03,class_balance,PASS,False,0.4988,minority share >= 0.05
+gold:D03,payload_null_rate,PASS,False,0.0,<= 0.05
+gold:D03,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+gold:D03,no_control_characters,PASS,False,0,0 payloads with control chars
+gold:D03,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+gold:D03,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+gold:D03,split_values,PASS,False,ok,"subset of ['train', 'validation', 'calibration', 'test_internal']"
+gold:D03,split_disjoint_payload_sha256,PASS,False,0,0 keys in two splits
+gold:D03,split_disjoint_canonical_url_sha256,PASS,False,0,0 keys in two splits
+gold:D03,split_disjoint_domain_key,PASS,False,0,0 keys in two splits
+external:D02:test_projected,required_columns,PASS,False,none missing,all present
+external:D02:test_projected,min_rows,PASS,False,168060,>= 1
+external:D02:test_projected,sample_id_unique,PASS,False,0,0 duplicates
+external:D02:test_projected,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D02:test_projected,class_balance,PASS,False,0.457,minority share >= 0.0
+external:D02:test_projected,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D02:test_projected,payload_fits_qr_capacity,WARN,False,7,len <= 2953 (QR v40-L bytes)
+external:D02:test_projected,no_control_characters,PASS,False,0,0 payloads with control chars
+external:D02:test_projected,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D02:test_projected,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D02:test_projected,timestamp_parse_rate,PASS,False,1.0,>= 0.95 of non-empty
+external:D02:test_projected,no_future_timestamps,PASS,False,0,0
+external:D02:train_projected,required_columns,PASS,False,none missing,all present
+external:D02:train_projected,min_rows,PASS,False,498255,>= 1
+external:D02:train_projected,sample_id_unique,PASS,False,0,0 duplicates
+external:D02:train_projected,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D02:train_projected,class_balance,PASS,False,0.4446,minority share >= 0.0
+external:D02:train_projected,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D02:train_projected,payload_fits_qr_capacity,WARN,False,3,len <= 2953 (QR v40-L bytes)
+external:D02:train_projected,no_control_characters,PASS,False,0,0 payloads with control chars
+external:D02:train_projected,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D02:train_projected,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D02:train_projected,timestamp_parse_rate,PASS,False,1.0,>= 0.95 of non-empty
+external:D02:train_projected,no_future_timestamps,PASS,False,0,0
+external:D05:dataset_url,required_columns,PASS,False,none missing,all present
+external:D05:dataset_url,min_rows,PASS,False,53116,>= 1
+external:D05:dataset_url,sample_id_unique,PASS,False,0,0 duplicates
+external:D05:dataset_url,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D05:dataset_url,class_balance,PASS,False,0.3089,minority share >= 0.0
+external:D05:dataset_url,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D05:dataset_url,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+external:D05:dataset_url,no_control_characters,PASS,False,0,0 payloads with control chars
+external:D05:dataset_url,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D05:dataset_url,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D05:dataset_url,timestamp_parse_rate,PASS,False,1.0,>= 0.95 of non-empty
+external:D05:dataset_url,no_future_timestamps,PASS,False,0,0
+external:D06:PhiUSIIL_Phishing_URL_Dataset,required_columns,PASS,False,none missing,all present
+external:D06:PhiUSIIL_Phishing_URL_Dataset,min_rows,PASS,False,235795,>= 1
+external:D06:PhiUSIIL_Phishing_URL_Dataset,sample_id_unique,PASS,False,0,0 duplicates
+external:D06:PhiUSIIL_Phishing_URL_Dataset,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D06:PhiUSIIL_Phishing_URL_Dataset,class_balance,PASS,False,0.4281,minority share >= 0.0
+external:D06:PhiUSIIL_Phishing_URL_Dataset,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D06:PhiUSIIL_Phishing_URL_Dataset,payload_fits_qr_capacity,WARN,False,8,len <= 2953 (QR v40-L bytes)
+external:D06:PhiUSIIL_Phishing_URL_Dataset,no_control_characters,PASS,False,0,0 payloads with control chars
+external:D06:PhiUSIIL_Phishing_URL_Dataset,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D06:PhiUSIIL_Phishing_URL_Dataset,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D12:test_projected,required_columns,PASS,False,none missing,all present
+external:D12:test_projected,min_rows,PASS,False,113232,>= 1
+external:D12:test_projected,sample_id_unique,PASS,False,0,0 duplicates
+external:D12:test_projected,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D12:test_projected,class_balance,PASS,False,0.4977,minority share >= 0.0
+external:D12:test_projected,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D12:test_projected,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+external:D12:test_projected,no_control_characters,WARN,False,12,0 payloads with control chars
+external:D12:test_projected,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D12:test_projected,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D13:test_projected,required_columns,PASS,False,none missing,all present
+external:D13:test_projected,min_rows,PASS,False,3772,>= 1
+external:D13:test_projected,sample_id_unique,PASS,False,0,0 duplicates
+external:D13:test_projected,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D13:test_projected,class_balance,PASS,False,0.5,minority share >= 0.0
+external:D13:test_projected,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D13:test_projected,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+external:D13:test_projected,no_control_characters,PASS,False,0,0 payloads with control chars
+external:D13:test_projected,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D13:test_projected,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D13:train_projected,required_columns,PASS,False,none missing,all present
+external:D13:train_projected,min_rows,PASS,False,7658,>= 1
+external:D13:train_projected,sample_id_unique,PASS,False,0,0 duplicates
+external:D13:train_projected,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D13:train_projected,class_balance,PASS,False,0.5,minority share >= 0.0
+external:D13:train_projected,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D13:train_projected,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+external:D13:train_projected,no_control_characters,PASS,False,0,0 payloads with control chars
+external:D13:train_projected,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D13:train_projected,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D14:ebbu2017,required_columns,PASS,False,none missing,all present
+external:D14:ebbu2017,min_rows,PASS,False,73575,>= 1
+external:D14:ebbu2017,sample_id_unique,PASS,False,0,0 duplicates
+external:D14:ebbu2017,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+external:D14:ebbu2017,class_balance,PASS,False,0.4947,minority share >= 0.0
+external:D14:ebbu2017,payload_null_rate,PASS,False,0.0,<= 0.05
+external:D14:ebbu2017,payload_fits_qr_capacity,WARN,False,2,len <= 2953 (QR v40-L bytes)
+external:D14:ebbu2017,no_control_characters,WARN,False,2,0 payloads with control chars
+external:D14:ebbu2017,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+external:D14:ebbu2017,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+public_qr:D15,required_columns,PASS,False,none missing,all present
+public_qr:D15,min_rows,PASS,False,1000,>= 1
+public_qr:D15,sample_id_unique,PASS,False,0,0 duplicates
+public_qr:D15,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+public_qr:D15,class_balance,PASS,False,0.5,minority share >= 0.0
+public_qr:D15,payload_null_rate,PASS,False,0.0,<= 0.05
+public_qr:D15,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+public_qr:D15,no_control_characters,PASS,False,0,0 payloads with control chars
+public_qr:D15,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+public_qr:D15,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256
+public_qr:D16,required_columns,PASS,False,none missing,all present
+public_qr:D16,min_rows,PASS,False,700,>= 1
+public_qr:D16,sample_id_unique,PASS,False,0,0 duplicates
+public_qr:D16,label_domain,PASS,False,0,"labels in (0, 1, 2, 3, 4)"
+public_qr:D16,class_balance,PASS,False,0.5,minority share >= 0.0
+public_qr:D16,payload_null_rate,PASS,False,0.0,<= 0.05
+public_qr:D16,payload_fits_qr_capacity,PASS,False,0,len <= 2953 (QR v40-L bytes)
+public_qr:D16,no_control_characters,PASS,False,0,0 payloads with control chars
+public_qr:D16,payload_sha256_format,PASS,False,0,lowercase hex SHA-256
+public_qr:D16,canonical_url_sha256_format,PASS,False,0,lowercase hex SHA-256

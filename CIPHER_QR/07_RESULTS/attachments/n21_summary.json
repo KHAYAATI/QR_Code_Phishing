@@ -1,0 +1,37 @@
+{
+ "status": "COMPLETED",
+ "formats_audited": [
+  "Excel"
+ ],
+ "formats_excluded": [
+  "Excel"
+ ],
+ "verdict": "SUPPORTED (provenance shortcut in Excel: excluded from detection claims)",
+ "per_format": {
+  "Excel": {
+   "status": "COMPLETED",
+   "format": "Excel",
+   "n": 20000,
+   "n_features": 42,
+   "n_duplicate_groups": 13971,
+   "split_sizes": {
+    "train": 11994,
+    "validation": 3749,
+    "test": 4257
+   },
+   "generated_share_by_class": {
+    "benign": 1.0,
+    "malicious": 0.0
+   },
+   "most_generated_class": "benign",
+   "test_auc_all_features": 1.0,
+   "test_auc_size_shape_only": 0.9996457074993019,
+   "best_single_feature": "macro_token_count",
+   "test_auc_best_single_feature": 0.9982422749168,
+   "test_auc_permuted_labels": 0.4887028994819663,
+   "verdict": "SUPPORTED (provenance shortcut: 100% of benign files generated; size/shape-only test AUC 0.9996; excluded from detection claims)",
+   "usable_for_detection_claims": false,
+   "source_file": "Excel_All_Features.csv"
+  }
+ }
+}

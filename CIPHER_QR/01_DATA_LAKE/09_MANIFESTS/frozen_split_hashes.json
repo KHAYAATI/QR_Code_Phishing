@@ -1,0 +1,22 @@
+{
+  "calibration": {
+    "n": 999,
+    "pos_rate": 0.4984984984984985,
+    "sha256": "6f93b99c4fccaf684f6a15c6fece57e1ff611b6050e6bc7b68ee8fd3c6a9425a"
+  },
+  "test_internal": {
+    "n": 999,
+    "pos_rate": 0.4994994994994995,
+    "sha256": "63e0535af2297917af21fbdc66cbfd58816ff1e46d58e1bc88ec257af28b2e68"
+  },
+  "train": {
+    "n": 6491,
+    "pos_rate": 0.49884455399784317,
+    "sha256": "928e29509dd417117f8b9f9615cb2b79752c76e53e32fa067ccfccd3778b3bef"
+  },
+  "validation": {
+    "n": 1498,
+    "pos_rate": 0.4986648865153538,
+    "sha256": "3c4b1d65cadff95fb4d481cce07c7adfbe3e347a9a61684f32bf097e3c44c000"
+  }
+}

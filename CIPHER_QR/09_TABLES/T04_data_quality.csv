@@ -1,0 +1,9 @@
+property,value
+n,9987
+n_after_dedup,9987
+decode_rate,1.0
+payload_reencode_verified_rate,1.0
+n_exact_dup_groups,25
+n_near_dup_pairs,13850
+timestamps_available,False
+campaign_ids_available,False

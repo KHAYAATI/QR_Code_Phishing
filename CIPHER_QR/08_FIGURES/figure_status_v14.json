@@ -1,0 +1,30 @@
+{
+ "F49_v14_research_pipeline": "OK",
+ "F50_data_governance": "OK",
+ "F51_overfitting_control": "OK",
+ "F52_N15_base_rate": "OK",
+ "F53_N16_temporal_drift": "OK",
+ "F54_N17_N18_brands_and_label_consistency": "OK",
+ "F55_real_corpus_composition": "OK",
+ "F56_real_world_curves": "OK",
+ "F57_data_contracts": "OK",
+ "F58_N19_format_shortcuts": "OK",
+ "F59_N20_multi_source_loco": "OK",
+ "F60_N21_attachment_provenance": "OK",
+ "tables": {
+  "T38_related_work_summary": "OK",
+  "T39_real_world_results": "OK",
+  "T41_overfitting_report": "OK",
+  "T40_N15_base_rate": "OK",
+  "T44_N19_format_probe": "OK",
+  "T45_N20_loco": "OK",
+  "T46_N21_attachment_provenance": "OK",
+  "T42_data_contracts": "OK",
+  "T43_dataset_inventory": "OK"
+ },
+ "F40_contribution_summary": "OK",
+ "red_flags": {
+  "n": 18,
+  "model_claims": 0
+ }
+}

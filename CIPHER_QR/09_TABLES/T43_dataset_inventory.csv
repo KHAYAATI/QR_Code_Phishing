@@ -1,0 +1,11 @@
+dataset_id,dataset_name,license,files,MB
+D01,CIC-Trap4Phish 2025,UNKNOWN (not stated on page),1,6.1
+D02,PhreshPhish,CC BY 4.0 (dataset card),4,76.5
+D03,Trad & Chehab Quishing Dataset,CC BY 4.0 (repository LICENSE),1,8.8
+D05,PhishVN URL dataset,CC BY 4.0,2,6.7
+D06,PhiUSIIL Phishing URL,CC BY 4.0,1,14.7
+D12,Federated Phishing URLs (flwrlabs),Apache-2.0 (dataset card),2,39.5
+D13,Web page phishing detection (Hannousse & Yahiouche),CC BY 4.0 (Hugging Face mirror),2,0.5
+D14,Ebbu2017 phishing URL dataset (Sahingoz et al.),"public GitHub repository (no licence file; research use, cite the paper)",2,5.1
+D15,1000 Images of Malicious and Benign QR codes 2025 (Galadima),CC BY 4.0,1000,0.7
+D16,"Multi-version Benign & Malicious QR codes (Kaggle, samahsadiq)","UNKNOWN (not stated on the Kaggle page, checked 2026-12-17)",700,2.4

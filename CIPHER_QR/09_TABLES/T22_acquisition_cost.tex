@@ -1,0 +1,23 @@
+% Evidence acquisition
+% generated from 07_RESULTS artifacts (booktabs)
+\begin{tabular}{lrrrrrr}
+\toprule
+policy & coverage & selective\_risk & bayes\_cost & mean\_cost & mean\_n\_actions & auc \\
+\midrule
+fixed[decode>visual>context] & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 2.0000 & 0.9748 \\
+fixed[visual>decode>context] & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 2.0000 & 0.9748 \\
+random & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 2.0000 & 0.9748 \\
+confidence\_cascade(c=0.9,decode-first) & 0.6336 & 0.0237 & 0.1815 & 0.0238 & 1.4264 & 0.9753 \\
+confidence\_cascade(c=0.97,visual-first) & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 2.0000 & 0.9748 \\
+entropy\_cascade(h=0.3,visual-first) & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 2.0000 & 0.9748 \\
+cost\_greedy\_bayes & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 2.0000 & 0.9748 \\
+learned\_voi(λ=0.0) & 0.6236 & 0.0225 & 0.1783 & 0.0239 & 1.7127 & 0.9714 \\
+learned\_voi(λ=0.05) & 0.6236 & 0.0225 & 0.1783 & 0.0239 & 1.7127 & 0.9714 \\
+learned\_voi(λ=0.2) & 0.6096 & 0.0230 & 0.1798 & 0.0233 & 1.6647 & 0.9683 \\
+learned\_voi(λ=1.0) & 0.5866 & 0.0273 & 0.1817 & 0.0218 & 1.0901 & 0.9610 \\
+learned\_voi(λ=3.0) & 0.4494 & 0.0200 & 0.2009 & 0.0162 & 0.7998 & 0.9043 \\
+conformal\_stopping(visual-first) & 0.5706 & 0.0526 & 0.2532 & 0.0124 & 1.5115 & 0.9096 \\
+conformal\_stopping(decode-first) & 0.6306 & 0.0286 & 0.1847 & 0.0237 & 1.1812 & 0.9735 \\
+static\_full\_fusion & 0.6286 & 0.0223 & 0.1698 & 0.0239 & 3.0000 & 0.9748 \\
+\bottomrule
+\end{tabular}

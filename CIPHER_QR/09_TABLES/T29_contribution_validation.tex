@@ -1,0 +1,46 @@
+% Contribution validation
+% generated from 07_RESULTS artifacts (booktabs)
+\begin{tabular}{lllll}
+\toprule
+contribution\_id & contribution\_name & classification & validation\_status & final\_decision \\
+\midrule
+C1 & CF-QRBench counterfactual twin benchmark & Novel — core & SUPPORTED [COLAB\_L4] & KEEP \\
+C2 & Visual shortcut learning audit & Novel — core & SUPPORTED [COLAB\_L4] & KEEP \\
+C3 & Decoder reliability intelligence & Novel — supporting & SUPPORTED [COLAB\_L4] & KEEP \\
+C4 & Counterfactual invariant multimodal learning & Novel — core & NOT\_SUPPORTED [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+C5 & Cross-modal evidence contradiction graph & Novel — exploratory & NOT\_SUPPORTED (no significant gain over concatenation) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+C6 & Risk-constrained progressive evidence acquisition & Novel — core & NOT\_SUPPORTED [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+C7 & Risk-controlled selective detection & Novel — core & SUPPORTED (internal, exchangeable) [COLAB\_L4] & KEEP \\
+C8 & Leakage-audited cross-corpus evaluation & Novel — supporting & SUPPORTED [COLAB\_L4] & KEEP \\
+C9 & Conditional visual evidence utility & Novel — supporting & NOT\_SUPPORTED (CI includes 0 or negative) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+C10 & Evidence availability bias audit & Novel — supporting & NO\_BIAS\_DETECTED [COLAB\_L4] & KEEP \\
+C11 & Decoder-failure-aware risk decomposition & Novel — exploratory & NOT\_SUPPORTED (no component beats total entropy) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+C13 & Prevalence-aware operating points & Novel — supporting & COMPLETED (descriptive) [COLAB\_L4] & KEEP \\
+C14 & Lightweight distillation & Novel — exploratory & NOT\_SUPPORTED [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+C16 & Evidence trace faithfulness & Novel — supporting & SUPPORTED [COLAB\_L4] & KEEP \\
+C17 & Safe drift monitoring & Novel — exploratory & SUPPORTED [COLAB\_L4] & KEEP \\
+C18 & Large-scale label-independent rendering + multi-seed external validation & Novel — supporting & NOT\_SUPPORTED (external drop > 0.05) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+N1 & Payload-length leakage probe (new) & Novel — core & SUPPORTED [COLAB\_L4] & KEEP \\
+N2 & Canonical re-rendering test (new) & Novel — supporting & SUPPORTED [COLAB\_L4] & KEEP \\
+N3 & Independent payload ground-truth verification (new) & Novel — supporting & SUPPORTED [COLAB\_L4] & KEEP \\
+N4 & Payload-type routing gate (new) & Novel — supporting & COMPLETED (descriptive) [COLAB\_L4] & KEEP \\
+N5 & State-conditional calibration for acquisition (new) & Novel — exploratory & SUPPORTED [COLAB\_L4] & KEEP \\
+N6 & Conformal stopping for evidence acquisition (new) & Novel — exploratory & NOT\_SUPPORTED [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+N11 & Conditional ALLOW guarantee by Learn-then-Test (new) & Novel — core & NOT\_SUPPORTED (LTT kept phishing among allowed codes <= alpha in 5 of the 9 engines (seed x evidence state) that allowed a code; CRC in 4 of 10; allow rate 0.186 vs 0.326) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+N12 & Evidence-state-conditional decision engines (new) & Novel — supporting & NOT\_SUPPORTED (state-conditional engine not valid) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+N13 & Two-level label-free shift gate: conformal OOD + score-shift alarm (new) & Novel — core & PARTIALLY\_SUPPORTED (shifted decision cost/scan 0.395 -> 0.338, coverage 0.50 -> 0.18; in-distribution abstentions added 0.009) [COLAB\_L4] & REPORT\_AS\_NEGATIVE\_OR\_DROP \\
+N14 & QR version padding against the length shortcut (new) & Novel — supporting & SUPPORTED (|r| 0.15 -> 0.05, internal AUC drop +0.001) [COLAB\_L4] & KEEP \\
+N15 & Base-rate-faithful risk control with label-shift-weighted CRC (new, v1.4) & Novel — core & SUPPORTED (false-block target violated in 100\% of low-base-rate benchmarks unweighted vs 0\% weighted; BLOCK recall 0.747 vs 0.650) & KEEP \\
+N16 & Temporal decay with a label-free drift alarm on real collection dates (new, v1.4) & Novel — supporting & NOT\_SUPPORTED (label-shift-adjusted KS over 9 weeks: Spearman ρ(drift, AUC) = 0.83, p = 0.00827; AUC slope +0.0025/week; raw KS vs base rate ρ = 0.10) & REPORT\_AS\_NEGATIVE \\
+N17 & Leave-brand-out generalisation of payload evidence (new, v1.4) & Novel — exploratory & SUPPORTED (AUC seen brands 0.996 vs unseen 0.990; Δ 95\% CI [0.005, 0.006]) & KEEP \\
+N18 & Cross-source label-consistency audit as a data-lake contract (new, v1.4) & Novel — supporting & SUPPORTED (max cross-corpus label-conflict rate 7.7\% on 78 shared URLs: D02:train\_projected vs D05:dataset\_url) & KEEP \\
+N19 & Corpus formatting shortcuts in phishing-URL benchmarks and a format-invariant view (new, v1.5) & Novel — core & NOT\_SUPPORTED (format-only AUC >= 0.75 on 4 of 7 corpora, max 0.990; canonical view: in-corpus AUC change -0.0019, cross-corpus mean change -0.0423; selected view: raw on external validation) & REPORT\_AS\_NEGATIVE \\
+N20 & Multi-source training with leave-one-corpus-out evaluation (new, v1.5) & Novel — supporting & SUPPORTED (leave-one-corpus-out vs single-source on 6 unseen corpora: mean AUC change +0.1051, improved on 6/6, sign-test p = 0.0156) & KEEP \\
+N21 & Provenance-shortcut audit of attachment-feature corpora (new, v1.6) & Novel — supporting & SUPPORTED (provenance shortcut in Excel: excluded from detection claims) & KEEP \\
+OC & Over-fitting control protocol (v1.4) & Novel — supporting & SUPPORTED (permuted-label val AUC 0.478 (99\% CI [0.436, 0.520], 40 shuffles); |val - internal test| AUC 0.002; train-val gap 0.020 -> 0.002 as n grows) & KEEP \\
+N7 & Mask-pattern shortcut audit and mask-balanced evaluation & Novel — core & SUPPORTED [COLAB\_L4] & KEEP (pilot only) \\
+N8 & Mask-swap minimal counterfactual twins & Novel — core & SUPPORTED [COLAB\_L4] & KEEP (pilot only) \\
+N9 & Residual visual evidence after removing length and mask & Novel — supporting & SUPPORTED [COLAB\_L4] & KEEP (pilot only) \\
+N10 & ECC-level twins (same payload, generator, version, mask) & Novel — exploratory & SUPPORTED [COLAB\_L4] & KEEP (pilot only) \\
+\bottomrule
+\end{tabular}

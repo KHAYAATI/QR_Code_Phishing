@@ -1,0 +1,7 @@
+{
+  "visual_auc": 0.870869739478958,
+  "residual_auc": 0.686064128256513,
+  "r2_visual_score_explained_by_length_mask": 0.4938371194894393,
+  "note": "residual = visual logit minus its linear prediction from log-length and mask (fit on validation)",
+  "profile": "COLAB_L4"
+}

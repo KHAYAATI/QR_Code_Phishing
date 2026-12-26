@@ -1,0 +1,2 @@
+corpus,n_single,n_multi,auc_single,auc_multi,max_auc_single_on_common_urls
+PhishVN,10537,10421,0.5930432643471019,0.8197996919412487,0.610802764144309

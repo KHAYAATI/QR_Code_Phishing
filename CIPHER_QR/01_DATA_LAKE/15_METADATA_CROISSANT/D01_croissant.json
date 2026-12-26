@@ -1,0 +1,95 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "sc": "https://schema.org/",
+    "dct": "http://purl.org/dc/terms/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "conformsTo": "dct:conformsTo",
+    "citeAs": "cr:citeAs",
+    "recordSet": "cr:recordSet",
+    "field": "cr:field",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "source": "cr:source",
+    "fileObject": "cr:fileObject",
+    "extract": "cr:extract",
+    "column": "cr:column"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "CIC-Trap4Phish 2025",
+  "url": "https://www.unb.ca/cic/datasets/trap4phish2025.html",
+  "license": "UNKNOWN (not stated on page)",
+  "citeAs": "Nejati F. et al., CIC-Trap4Phish: A Unified Multi-Format Dataset for Phishing and Quishing Attachment Detection, arXiv:2602.09015 (2026) [preprint]",
+  "description": "CIC-Trap4Phish 2025 as harmonised by CIPHER-QR (role: attachment-feature tables: N21 provenance-shortcut audit only (the tables hold no QR image and no URL)).",
+  "isAccessibleForFree": true,
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "Excel_All_Features.csv",
+      "name": "Excel_All_Features.csv",
+      "contentUrl": "nan",
+      "sha256": "c7bc6d70050dd9d622ef158a3c6db868bc881b4a124726c7e90bcf5d64dbb867",
+      "contentSize": "6426679 B",
+      "encodingFormat": "application/octet-stream"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "samples",
+      "name": "samples",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "samples/payload",
+          "name": "payload",
+          "dataType": "sc:Text",
+          "description": "QR payload / URL string (never resolved)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/harmonized_label",
+          "name": "harmonized_label",
+          "dataType": "sc:Integer",
+          "description": "0 benign, 1 phishing"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/canonical_url_sha256",
+          "name": "canonical_url_sha256",
+          "dataType": "sc:Text",
+          "description": "SHA-256 of the canonicalised URL (leakage grouping key)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/collection_timestamp",
+          "name": "collection_timestamp",
+          "dataType": "sc:Date",
+          "description": "publisher collection date when available"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "samples/assigned_split",
+          "name": "assigned_split",
+          "dataType": "sc:Text",
+          "description": "frozen split"
+        }
+      ]
+    }
+  ],
+  "rai:dataCollection": "QR images generated from URL lists; Excel subset: benign files generated (see N21)",
+  "rai:dataUseCases": "attachment-feature tables: N21 provenance-shortcut audit only (the tables hold no QR image and no URL)",
+  "rai:dataLimitations": "URLs are inert strings; payloads never resolved. Labels as published, harmonised by label_map.",
+  "cipherqr:label_map": {
+    "benign": 0,
+    "malicious": 1,
+    "phishing": 1,
+    "legitimate": 0
+  },
+  "cipherqr:measured": {}
+}

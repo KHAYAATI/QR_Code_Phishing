@@ -1,0 +1,32 @@
+corruption,severity,decode success,AUC,Brier,failure category
+none,0,1.0,0.974,0.068,clean
+gaussian_blur,1,1.0,0.973,0.277,calibration collapse
+gaussian_blur,3,1.0,0.86,0.48,calibration collapse
+gaussian_blur,5,0.0,0.5,0.48,extraction failure
+motion_blur,1,1.0,0.972,0.338,calibration collapse
+motion_blur,3,0.0,0.566,0.48,extraction failure
+motion_blur,5,0.0,0.5,0.48,extraction failure
+jpeg,1,1.0,0.974,0.067,graceful
+jpeg,3,1.0,0.974,0.069,graceful
+jpeg,5,1.0,0.973,0.105,graceful
+downscale,1,1.0,0.973,0.193,graceful
+downscale,3,1.0,0.973,0.383,calibration collapse
+downscale,5,0.0,0.5,0.48,extraction failure
+rotation,1,1.0,0.972,0.098,graceful
+rotation,3,0.0,0.606,0.321,extraction failure
+rotation,5,0.0,0.504,0.381,extraction failure
+perspective,1,1.0,0.972,0.142,graceful
+perspective,3,1.0,0.969,0.253,calibration collapse
+perspective,5,1.0,0.97,0.414,calibration collapse
+illumination,1,1.0,0.973,0.111,graceful
+illumination,3,1.0,0.973,0.396,calibration collapse
+illumination,5,1.0,0.973,0.445,calibration collapse
+contrast,1,1.0,0.973,0.388,calibration collapse
+contrast,3,1.0,0.5,0.48,calibration collapse
+contrast,5,1.0,0.5,0.48,calibration collapse
+occlusion,1,0.96,0.967,0.075,graceful
+occlusion,3,0.927,0.963,0.079,graceful
+occlusion,5,0.0,0.818,0.208,extraction failure
+print_scan,1,1.0,0.948,0.479,calibration collapse
+print_scan,3,1.0,0.5,0.48,calibration collapse
+print_scan,5,0.0,0.5,0.48,extraction failure

@@ -1,0 +1,11 @@
+{
+  "status": "COMPLETED",
+  "selected_view": "raw",
+  "selection_basis": "external validation",
+  "in_corpus_auc_raw": 0.9948268895556204,
+  "in_corpus_auc_canonical": 0.9929133440774267,
+  "cross_corpus_auc_raw": 0.8431889092269511,
+  "cross_corpus_auc_canonical": 0.8008956532650472,
+  "max_format_only_auc": 0.9901461946395299,
+  "corpus_max_format_only_auc": "D06"
+}

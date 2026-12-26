@@ -1,0 +1,18 @@
+{
+  "D01": "COMPLETED_FROM_LOCAL (1 file(s))",
+  "D02": "COMPLETED",
+  "D03": "COMPLETED",
+  "D04": "WITHDRAWN: not used by any experiment (decoder robustness is measured on D03 and CF-QRBench); cited only",
+  "D05": "COMPLETED (+ your local copy)",
+  "D06": "COMPLETED",
+  "D07": "WITHDRAWN: the PhishTank feed needs an API key; dated positives come from PhreshPhish's temporal test split",
+  "D08": "WITHDRAWN: related-work comparison only (code, no labelled data); nothing is downloaded",
+  "D09": "WITHDRAWN: prior work of the authors (IEEE Access 2026); no data are taken from it; cited only",
+  "D10": "WITHDRAWN: human-factors survey: context only, not used for training or evaluation; cited only",
+  "D12": "COMPLETED",
+  "D13": "COMPLETED",
+  "D14": "COMPLETED",
+  "D15": "COMPLETED_FROM_LOCAL (1000 file(s))",
+  "D16": "COMPLETED_FROM_LOCAL (700 file(s))",
+  "D11": "NOT_APPLICABLE"
+}

@@ -1,0 +1,63 @@
+{
+  "status": "COMPLETED",
+  "per_corpus": [
+    {
+      "corpus": "D05",
+      "loco_auc": 0.8197996919412487,
+      "single_dev_auc": 0.5930432643471019,
+      "delta": 0.22675642759414683
+    },
+    {
+      "corpus": "D06",
+      "loco_auc": 0.8660236142620201,
+      "single_dev_auc": 0.8236508690964601,
+      "delta": 0.04237274516556
+    },
+    {
+      "corpus": "D12",
+      "loco_auc": 0.9336212572713264,
+      "single_dev_auc": 0.863568319290533,
+      "delta": 0.07005293798079337
+    },
+    {
+      "corpus": "D14",
+      "loco_auc": 0.9705624349244313,
+      "single_dev_auc": 0.8805471404624654,
+      "delta": 0.09001529446196588
+    },
+    {
+      "corpus": "D13",
+      "loco_auc": 0.8946126535382715,
+      "single_dev_auc": 0.8088916491140443,
+      "delta": 0.08572100442422714
+    },
+    {
+      "corpus": "D03",
+      "loco_auc": 0.9610610973793813,
+      "single_dev_auc": 0.8450832514087718,
+      "delta": 0.11597784597060945
+    }
+  ],
+  "mean_delta": 0.10514937593288377,
+  "n_corpora": 6,
+  "n_improved": 6,
+  "sign_test_p": 0.015625,
+  "view": "canonical (primary); raw = sensitivity",
+  "corpora": [
+    "D02",
+    "D05",
+    "D06",
+    "D12",
+    "D14",
+    "D13",
+    "D03"
+  ],
+  "raw_view": {
+    "status": "COMPLETED",
+    "mean_delta": 0.07125887430938914,
+    "n_corpora": 6,
+    "n_improved": 6,
+    "sign_test_p": 0.015625
+  },
+  "view_selected_on_external_validation_N19": "raw"
+}

@@ -1,0 +1,19 @@
+file,column,row,context,value,kind
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,val_auc,0,Excel | all features | HGB,1.0,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,val_auc,1,Excel | all features | LR,0.9999628195162076,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,val_auc,2,Excel | size & shape only | HGB,0.9994568789329086,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,val_auc,3,Excel | macro & API only | HGB,0.9999805517469392,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,test_auc,0,Excel | all features | HGB,1.0,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,test_auc,1,Excel | all features | LR,0.999898520346892,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,test_auc,2,Excel | size & shape only | HGB,0.999645707499302,intended probe (shortcut demonstration)
+07_RESULTS/attachments/n21_provenance_shortcut_probes.csv,test_auc,3,Excel | macro & API only | HGB,0.999991801862085,intended probe (shortcut demonstration)
+07_RESULTS/counterfactual/conditional_gap_by_length.csv,auc,6,4 | 189,1.0,intended probe (shortcut demonstration)
+07_RESULTS/real_world/model_results.csv,train_auc,2,CharCNN | 0.996802888888114,0.9992473289746684,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/model_results.csv,train_auc,3,fusion | 0.9971447529326724,0.9992785911487202,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/model_results.csv,train_auc,4,fusion_cal | 0.9971447529326724,0.99927859114872,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/n15_per_benchmark.csv,auc,43,benchmark-005 | 0.0005 | 43,0.999412230385005,"small-positive benchmark (n_pos = 45; AUC standard error ~ 0.003): sampling variance of one draw, report the mean over draws, not a claim"
+07_RESULTS/real_world/oc_alpha_selection.csv,train_auc,0,1e-07 | 0.9965216341554816,0.9999206840442716,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/oc_learning_curve.csv,train_auc,0,1000.0 | 0.9800021404036456,1.0,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/oc_learning_curve.csv,train_auc,1,5000.0 | 0.9912383052945498,1.0,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/oc_learning_curve.csv,train_auc,2,20000.0 | 0.9944568257362189,0.9999999797942896,"training-set score (over-fitting diagnostic, not a test claim)"
+07_RESULTS/real_world/oc_learning_curve.csv,train_auc,3,100000.0 | 0.996125285830197,0.9994472425818396,"training-set score (over-fitting diagnostic, not a test claim)"

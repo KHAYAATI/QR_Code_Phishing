@@ -1,0 +1,8 @@
+# CUDA wheels that still ship Pascal kernels (Quadro P6000 = sm_61; the wheels carry sm_60 SASS, binary-compatible).
+# Python 3.10-3.12 (recommended):
+--index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+# Python 3.13 instead:  pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+# Do NOT use cu128/cu129 wheels on Pascal: they no longer contain sm_6x kernels.
+# CIPHER-QR trains in FP32 on cc < 7.0 (no FP16/BF16 assumptions).

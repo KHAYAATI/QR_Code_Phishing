@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETED",
+  "bin": "week",
+  "n_bins": 9,
+  "n_months": 3,
+  "main_model": "fusion_cal",
+  "bins_available": {
+    "M": 3,
+    "W": 9
+  },
+  "min_n": 200,
+  "min_class": 20,
+  "spearman_raw_drift_vs_auc": 0.45000000000000007,
+  "spearman_raw_p": 0.22981701940035273,
+  "spearman_raw_drift_vs_pos_rate": 0.10000000000000003,
+  "spearman_raw_vs_pos_rate_p": 0.8099812610229277,
+  "auc_slope_per_bin": 0.002467952167498892,
+  "auc_first": 0.9888987926424115,
+  "auc_last": 0.9942207108814094,
+  "auc_min": 0.9578228261258915,
+  "auc_max": 0.9948684443562319,
+  "spearman_drift_vs_auc": 0.8333333333333335,
+  "spearman_p": 0.008267195767195767,
+  "drift_statistic": "label-shift-adjusted KS",
+  "prior_est_mae": 0.060221856570444404
+}

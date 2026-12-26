@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETED",
+  "held_out_brands": [
+    "amazon.com",
+    "at&t",
+    "bancaribe",
+    "booking",
+    "citadel credit union",
+    "facebook",
+    "nomura",
+    "outlook",
+    "rakuten",
+    "sbi securities co.,ltd."
+  ],
+  "n_unseen_brand_phish": 25291,
+  "n_seen_brand_phish": 49779,
+  "n_benign": 69182,
+  "auc_seen_brands": 0.9960059566606071,
+  "auc_unseen_brands": 0.9900195836276217,
+  "delta_auc_seen_minus_unseen": 0.005987227069853568,
+  "delta_lo": 0.005435695452755493,
+  "delta_hi": 0.006482754113166958,
+  "recall_at_val_1pct_fpr_unseen": 0.8153888735123166,
+  "recall_at_val_1pct_fpr_seen": 0.9240442756985877
+}

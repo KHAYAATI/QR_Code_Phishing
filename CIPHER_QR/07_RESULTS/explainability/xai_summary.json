@@ -1,0 +1,27 @@
+{
+  "modality_attribution_mean": {
+    "image": 0.06930000334978104,
+    "payload": 0.4156999886035919,
+    "context": 0.0
+  },
+  "deletion_faithfulness": {
+    "deletion_auc_attr": 0.21213671565055847,
+    "deletion_auc_random": 0.28999626636505127,
+    "faithful": true,
+    "curve_attr": [
+      0.44227540493011475,
+      0.2756021022796631,
+      0.06533468514680862,
+      0.06533468514680862
+    ],
+    "curve_random": [
+      0.44227540493011475,
+      0.3888172209262848,
+      0.2635578215122223,
+      0.06533468514680862
+    ]
+  },
+  "ig_fraction_on_function_patterns": 0.08733924478292465,
+  "function_pattern_area_fraction": 0.116943359375,
+  "shap_status": "available"
+}

@@ -1,0 +1,21 @@
+{
+  "delong_gat_vs_concat": {
+    "auc_a": 0.9827615230460922,
+    "auc_b": 0.9707935871743487,
+    "z": 5.108152109756127,
+    "p": 3.25324715137543e-07
+  },
+  "paired_bootstrap_gat_minus_concat": {
+    "diff": 0.011967935871743496,
+    "lo": -0.002124230394265966,
+    "hi": 0.03351879471270882,
+    "p_bootstrap": 0.287
+  },
+  "edge_type_counts_test": {
+    "supports": 1706,
+    "unknown": 1219,
+    "unavailable": 999,
+    "contradicts": 72
+  },
+  "note": "No context modality in D03: claimed-org edges come from brand tokens inside the payload only."
+}

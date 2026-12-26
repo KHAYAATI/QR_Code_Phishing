@@ -1,0 +1,7 @@
+format,probe,model,n_features,val AUC,test AUC [95% CI]
+Excel,all features,HGB,42,1.0,"1.0000 [1.0000, 1.0000]"
+Excel,all features,LR,42,0.9999628195162076,"0.9999 [0.9997, 1.0000]"
+Excel,size & shape only,HGB,6,0.9994568789329086,"0.9996 [0.9994, 0.9998]"
+Excel,macro & API only,HGB,21,0.9999805517469392,"1.0000 [1.0000, 1.0000]"
+Excel,best single feature (chosen on validation),HGB,1,0.9969786566862808,"0.9982 [0.9974, 0.9989]"
+Excel,"all features, permuted training labels (mean of 5)",HGB,42,0.4701042025958841,"0.4887 [0.4399, 0.5635]"

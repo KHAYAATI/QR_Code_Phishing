@@ -1,0 +1,3 @@
+dataset,images,decoded,evaluated (URL not in development),domain-disjoint,"shortcut AUROC, logistic","shortcut AUROC, boosting",H36a,"Track B full, domain-disjoint","Track B image only, all","URL-only reference, domain-disjoint",H36b
+"D15 Galadima 2025 (1,000 QR images)",1000,100.0%,890,488,"0.811 [0.785, 0.838]","0.796 [0.769, 0.825]",LABEL_LEAKY,"0.943 [0.924, 0.961]","0.742 [0.708, 0.772]",0.935,TRANSFERS
+D16 multi-version QR (700 images),700,100.0%,700,497,"0.330 [0.220, 0.453]","0.514 [0.454, 0.568]",NO_LEAK_DETECTED,"0.938 [0.840, 0.999]","0.509 [0.495, 0.523]",0.988,TRANSFERS

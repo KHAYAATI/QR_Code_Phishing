@@ -1,0 +1,76 @@
+{
+  "plan": {
+    "harness": false,
+    "dev": "D02:train_projected",
+    "external_validation": [
+      "D05:dataset_url",
+      "D06:PhiUSIIL_Phishing_URL_Dataset",
+      "D12:test_projected"
+    ],
+    "external_test": [
+      "D02:test_projected",
+      "D14:ebbu2017",
+      "D13:all",
+      "D03:real_generator_qr"
+    ]
+  },
+  "seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "harness": false,
+  "profile": "COLAB_L4",
+  "device": "cuda",
+  "hw": {
+    "cpus": 12,
+    "n_jobs": 10,
+    "torch_threads": 6,
+    "batch": 256,
+    "vram_gb": 22.0
+  },
+  "n_dev": 498223,
+  "splits": {
+    "train": 323844,
+    "validation": 74733,
+    "calibration": 49823,
+    "test_internal": 49823
+  },
+  "sets": {
+    "internal_test": {
+      "role": "internal_test",
+      "n": 49823
+    },
+    "D05:dataset_url": {
+      "role": "external_validation",
+      "n": 51771
+    },
+    "D06:PhiUSIIL_Phishing_URL_Dataset": {
+      "role": "external_validation",
+      "n": 82984
+    },
+    "D12:test_projected": {
+      "role": "external_validation",
+      "n": 77974
+    },
+    "D02:test_projected": {
+      "role": "external_test",
+      "n": 83595
+    },
+    "D14:ebbu2017": {
+      "role": "external_test",
+      "n": 54961
+    },
+    "D13:all": {
+      "role": "external_test",
+      "n": 8611
+    },
+    "D03:real_generator_qr": {
+      "role": "external_test",
+      "n": 8467
+    }
+  },
+  "note": ""
+}

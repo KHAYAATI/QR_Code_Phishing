@@ -1,0 +1,37 @@
+probe / test,value
+length only,0.7672645290581162
+QR metadata only,0.809811623246493
+mask only,0.656871743486974
+pixels→length R² (N1),0.9475544293259123
+length_matched_binned: VisualCNN,0.6876190476190476
+length_matched_binned: pixel LightGBM,0.7321088435374149
+length_matched_binned: URL,0.9492063492063492
+length_matched_exact: VisualCNN,0.6549027895181742
+length_matched_exact: pixel LightGBM,0.6972889747615022
+length_matched_exact: URL,0.9432133800265668
+visualcnn_in_style: AUC on twins,0.6487568470273881
+visualcnn_in_style: CIS,0.2146428969269971
+visualcnn_in_style: flip rate,0.20086753420086753
+visualcnn_heldout_style: AUC on twins,0.6025330661322645
+visualcnn_heldout_style: CIS,0.235213730640531
+visualcnn_heldout_style: flip rate,0.21621621621621623
+N2 canonical re-render: AUC orig,0.8614894943019944
+N2: AUC canonical,0.7254829950142451
+N7: mask_only_auc,0.656871743486974
+N7: visualcnn_auc_unmatched,0.870869739478958
+N7: n_mask_and_length_matched,346.0
+N7: visualcnn_auc_mask_and_length_matched,0.6914363994787665
+N7: url_auc_mask_and_length_matched,0.9399244879548264
+N8: CIS,0.46420380446885245
+N8: CIS_rel,1.7017547127856458
+N8: pred_spread,0.27277950281623453
+N8: flip_rate,0.5266666666666666
+N8: confidence_instability,0.12769342580635568
+N9: visual_auc,0.870869739478958
+N9: residual_auc,0.686064128256513
+N9: r2_visual_score_explained_by_length_mask,0.4938371194894393
+N10: CIS,0.2826349655099745
+N10: CIS_rel,1.0382623121783439
+N10: pred_spread,0.2722192284115441
+N10: flip_rate,0.2755102040816326
+N10: confidence_instability,0.18080277844066067

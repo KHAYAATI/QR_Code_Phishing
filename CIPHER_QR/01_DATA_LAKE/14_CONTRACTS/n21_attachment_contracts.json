@@ -1,0 +1,13 @@
+[
+ {
+  "layer": "raw:D01:Excel",
+  "check": "class_provenance_balanced",
+  "critical": true,
+  "status": "FAIL",
+  "observed": {
+   "benign": 1.0,
+   "malicious": 0.0
+  },
+  "expected": "no class drawn >= 95% from generated files"
+ }
+]

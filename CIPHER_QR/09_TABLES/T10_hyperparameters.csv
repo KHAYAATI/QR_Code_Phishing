@@ -1,0 +1,26 @@
+parameter,value
+name,COLAB_L4
+max_samples_per_dataset,None
+seeds,"[42, 123, 2026, 3407, 7777]"
+epochs,6
+cf_variants_per_payload,3
+bootstrap_iters,1000
+robustness_subset,600
+optuna_trials,10
+publication_grade,False
+ciml_variants,all
+ciml_epochs,None
+large_max_urls,None
+large_seeds,"[42, 123, 2026, 3407, 7777]"
+large_epochs,4
+large_pair_fraction,0.2
+ext_max_urls,100000
+real_seeds,None
+real_epochs,6
+learning_curve_sizes,"(1000, 5000, 20000, 100000, None)"
+real_max_urls,None
+hw_cpus,12
+hw_n_jobs,10
+hw_torch_threads,6
+hw_batch,256
+hw_vram_gb,22.0

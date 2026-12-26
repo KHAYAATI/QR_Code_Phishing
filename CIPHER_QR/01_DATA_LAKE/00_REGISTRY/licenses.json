@@ -1,0 +1,98 @@
+{
+  "D01": {
+    "name": "CIC-Trap4Phish 2025",
+    "license": "UNKNOWN (not stated on page)",
+    "redistribution": "not allowed (licence unknown): local use only, cite the source",
+    "usage_terms": "page re-checked 2026-12-16: no licence or terms stated (footer: (c) University of New Brunswick)"
+  },
+  "D02": {
+    "name": "PhreshPhish",
+    "license": "CC BY 4.0 (dataset card)",
+    "redistribution": "allowed with attribution",
+    "usage_terms": "dataset card (checked 2026-12-16): 'should only be used for anti-phishing research' -- a publisher request stated next to the licence, not a CC BY 4.0 condition; honoured here"
+  },
+  "D03": {
+    "name": "Trad & Chehab Quishing Dataset",
+    "license": "CC BY 4.0 (repository LICENSE)",
+    "redistribution": "allowed with attribution",
+    "usage_terms": ""
+  },
+  "D04": {
+    "name": "PhishVN QR study",
+    "license": "CC BY 4.0",
+    "redistribution": "allowed with attribution",
+    "usage_terms": ""
+  },
+  "D05": {
+    "name": "PhishVN URL dataset",
+    "license": "CC BY 4.0",
+    "redistribution": "allowed with attribution",
+    "usage_terms": ""
+  },
+  "D06": {
+    "name": "PhiUSIIL Phishing URL",
+    "license": "CC BY 4.0",
+    "redistribution": "allowed with attribution",
+    "usage_terms": ""
+  },
+  "D07": {
+    "name": "PhishTank archived snapshots",
+    "license": "PhishTank terms of use (API key required for feed)",
+    "redistribution": "not allowed (publisher terms of use): local use only",
+    "usage_terms": ""
+  },
+  "D08": {
+    "name": "B-PhishQR artifacts",
+    "license": "UNKNOWN",
+    "redistribution": "not allowed (licence unknown): local use only, cite the source",
+    "usage_terms": ""
+  },
+  "D09": {
+    "name": "ADAPT-PHISH artifacts",
+    "license": "UNKNOWN",
+    "redistribution": "not allowed (licence unknown): local use only, cite the source",
+    "usage_terms": ""
+  },
+  "D10": {
+    "name": "Quishing awareness survey (Binus)",
+    "license": "UNKNOWN (check record)",
+    "redistribution": "not allowed (licence unknown): local use only, cite the source",
+    "usage_terms": ""
+  },
+  "D11": {
+    "name": "CF-QRBench (this work)",
+    "license": "CC BY 4.0 (manifests only)",
+    "redistribution": "allowed (CC BY 4.0, manifests only)",
+    "usage_terms": ""
+  },
+  "D12": {
+    "name": "Federated Phishing URLs (flwrlabs)",
+    "license": "Apache-2.0 (dataset card)",
+    "redistribution": "allowed with attribution",
+    "usage_terms": ""
+  },
+  "D13": {
+    "name": "Web page phishing detection (Hannousse & Yahiouche)",
+    "license": "CC BY 4.0 (Hugging Face mirror)",
+    "redistribution": "allowed with attribution",
+    "usage_terms": ""
+  },
+  "D14": {
+    "name": "Ebbu2017 phishing URL dataset (Sahingoz et al.)",
+    "license": "public GitHub repository (no licence file; research use, cite the paper)",
+    "redistribution": "not allowed (no licence = all rights reserved): local use only, cite the paper",
+    "usage_terms": ""
+  },
+  "D15": {
+    "name": "1000 Images of Malicious and Benign QR codes 2025 (Galadima)",
+    "license": "CC BY 4.0",
+    "redistribution": "allowed with attribution",
+    "usage_terms": "Mendeley Data record checked 2026-12-17: CC BY 4.0; 500 malicious and 500 benign URLs rendered as QR images by the publisher"
+  },
+  "D16": {
+    "name": "Multi-version Benign & Malicious QR codes (Kaggle, samahsadiq)",
+    "license": "UNKNOWN (not stated on the Kaggle page, checked 2026-12-17)",
+    "redistribution": "not allowed (licence unknown): local use only, cite the source",
+    "usage_terms": "Kaggle page checked 2026-12-17: 700 QR codes, the same 100 URLs (50 benign, 50 malicious) in folders for versions 2, 6, 7, 10, 20, 30 and 40; downloading needs a Kaggle account"
+  }
+}

@@ -1,0 +1,3 @@
+dataset,n_images,decoded,decode_rate,distinct_urls,url_seen_in_development,domain_seen_in_development,label_disagrees_with_development
+D15,1000,1000,1.0,990,110,512,0
+D16,700,700,1.0,87,0,203,0

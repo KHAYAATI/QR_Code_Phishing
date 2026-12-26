@@ -1,0 +1,11 @@
+{
+ "T38_related_work_summary": "OK",
+ "T39_real_world_results": "OK",
+ "T41_overfitting_report": "OK",
+ "T40_N15_base_rate": "OK",
+ "T44_N19_format_probe": "OK",
+ "T45_N20_loco": "OK",
+ "T46_N21_attachment_provenance": "OK",
+ "T42_data_contracts": "OK",
+ "T43_dataset_inventory": "OK"
+}

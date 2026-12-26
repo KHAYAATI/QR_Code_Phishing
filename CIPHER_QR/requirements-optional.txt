@@ -1,0 +1,15 @@
+# optional components (XAI, transformers, OCR, deployment, graph libs)
+shap>=0.45
+captum>=0.7
+transformers>=4.40
+tokenizers>=0.19
+sentence-transformers>=2.7
+torch-geometric>=2.5      # not required: the relational GAT is implemented in pure PyTorch
+pytesseract>=0.3.10       # + Tesseract binary (Windows: UB-Mannheim installer; Linux: apt install tesseract-ocr tesseract-ocr-ara tesseract-ocr-fra)
+mlflow>=2.12
+pandera>=0.19
+onnx>=1.16
+onnxruntime>=1.18
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9

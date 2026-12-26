@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CIPHER-QR: shortcut-audited and risk-aware detection of QR-code phishing"
+version: "1.10"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/KHAYAATI/QR_Code_Phishing"
+keywords:
+  - quishing
+  - QR-code phishing
+  - shortcut learning
+  - data leakage
+  - conformal risk control
+  - label shift
+  - data provenance
+authors:
+  - family-names: Khayati
+    given-names: Mohamed
+    orcid: "https://orcid.org/0009-0002-4465-0155"
+    email: mohamed.khayati@usms.ac.ma
+    affiliation: "Laboratory for Information Processing and Decision Support, FST Beni Mellal, Sultan Moulay Slimane University, Morocco"
+  - family-names: Bourigue
+    given-names: Rachid
+    orcid: "https://orcid.org/0009-0002-0355-7114"
+    affiliation: "Laboratory for Information Processing and Decision Support, FST Beni Mellal, Sultan Moulay Slimane University, Morocco"
+  - family-names: Ait Omar
+    given-names: Driss
+    orcid: "https://orcid.org/0000-0002-4096-8273"
+    affiliation: "Laboratory for Information Processing and Decision Support, FST Beni Mellal, Sultan Moulay Slimane University, Morocco"
+  - family-names: Baslam
+    given-names: Mohamed
+    orcid: "https://orcid.org/0000-0003-4819-533X"
+    affiliation: "Laboratory for Information Processing and Decision Support, FST Beni Mellal, Sultan Moulay Slimane University, Morocco"

@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-19T13:29:30",
+  "n_checks": 120,
+  "by_status": {
+    "PASS": 114,
+    "WARN": 6
+  },
+  "critical_failures": []
+}

@@ -1,0 +1,5 @@
+dataset,model,properties,auc,lo,hi,n,n_groups
+D15,logistic,"qr_version, qr_version_missing, image_side_px, dark_share, ecc_L, ecc_M, ecc_Q, ecc_H",0.8105519999999999,0.785488327491774,0.83800712230744,1000,990
+D15,gradient_boosting,"qr_version, qr_version_missing, image_side_px, dark_share, ecc_L, ecc_M, ecc_Q, ecc_H",0.7960280000000001,0.7692260381771606,0.8246021036754178,1000,990
+D16,logistic,"qr_version, qr_version_missing, image_side_px, dark_share, ecc_L, ecc_M, ecc_Q, ecc_H",0.3295020408163265,0.22012138702065373,0.45324641095176804,700,87
+D16,gradient_boosting,"qr_version, qr_version_missing, image_side_px, dark_share, ecc_L, ecc_M, ecc_Q, ecc_H",0.5138204081632654,0.45410363086561156,0.5680861961214251,700,87

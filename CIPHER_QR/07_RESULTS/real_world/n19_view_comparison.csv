@@ -1,0 +1,15 @@
+view,corpus,role,auc
+raw,D02,in-corpus (internal test),0.9948268895556204
+raw,D05,external validation,0.6701684480756553
+raw,D06,external validation,0.9393063818026551
+raw,D12,external validation,0.8470935110874604
+raw,D14,external test,0.8920829798006114
+raw,D13,external test,0.8144746334501103
+raw,D03,external test,0.896007501145213
+canonical,D02,in-corpus (internal test),0.9929133440774267
+canonical,D05,external validation,0.5757773888418785
+canonical,D06,external validation,0.8283252125475467
+canonical,D12,external validation,0.858633721941545
+canonical,D14,external test,0.8744592148320165
+canonical,D13,external test,0.7955183599325288
+canonical,D03,external test,0.8726600214947673

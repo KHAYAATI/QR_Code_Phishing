@@ -1,0 +1,36 @@
+{
+  "contracts": {
+    "PASS": 114,
+    "WARN": 6
+  },
+  "critical_failures": 0,
+  "n18_pairs": 45,
+  "n18_conflicting_urls": 82,
+  "n18_conflict_records": 82,
+  "n18_distinct_conflicting_urls": 75,
+  "n18_rows_removed": 175,
+  "n18_removed_from_external": {
+    "D02:test_projected": 9,
+    "D02:train_projected": 22,
+    "D05:dataset_url": 38,
+    "D06:PhiUSIIL_Phishing_URL_Dataset": 63,
+    "D12:test_projected": 32,
+    "D13:train_projected": 1,
+    "D14:ebbu2017": 10
+  },
+  "n18_max_conflict_rate": 0.07692307692307693,
+  "croissant_files": [
+    "D01_croissant.json",
+    "D02_croissant.json",
+    "D03_croissant.json",
+    "D05_croissant.json",
+    "D06_croissant.json",
+    "D12_croissant.json",
+    "D13_croissant.json",
+    "D14_croissant.json",
+    "D15_croissant.json",
+    "D16_croissant.json"
+  ],
+  "prov": "01_DATA_LAKE/16_LINEAGE_PROV/prov.json",
+  "datasheets": 16
+}

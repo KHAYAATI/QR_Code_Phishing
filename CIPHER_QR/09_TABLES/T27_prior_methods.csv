@@ -1,0 +1,4 @@
+method,source,protocol,ROC-AUC,note
+"Trad & Chehab (2025), XGBoost on QR pixels",reported in paper,their split (not grouped),0.9106,"reported, not re-run"
+"Our re-implementation, XGBoost on 32×32 pixels",executed,grouped leakage-free split,0.8874909819639278,approximate re-implementation
+"Amoah & Hayfron-Acquah (2022), LR on URLs",reported in paper,"random split, different data",,accuracy 96.47% (not comparable)

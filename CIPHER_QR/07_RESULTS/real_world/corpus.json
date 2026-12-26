@@ -1,0 +1,46 @@
+{
+  "dev_source": "D02:train_projected",
+  "temporal_test_source": "D02:test_projected",
+  "n_dev": 498223,
+  "dev_duplicates_removed": 0,
+  "splits": {
+    "train": 323844,
+    "validation": 74733,
+    "calibration": 49823,
+    "test_internal": 49823
+  },
+  "n_temporal_test": 168025,
+  "temporal_test_removed_exact_url_overlap": 15,
+  "temporal_test_share_seen_domain": 0.5024847492932599,
+  "dev_time_range": [
+    "2024-07-02 00:00:00+00:00",
+    "2025-09-08 00:00:00+00:00"
+  ],
+  "test_time_range": [
+    "2025-09-08 00:00:00+00:00",
+    "2025-12-16 00:00:00+00:00"
+  ],
+  "share_test_after_dev_max": 0.9940782621633686,
+  "frozen": {
+    "calibration": {
+      "n": 49823,
+      "pos_rate": 0.44457379122092205,
+      "sha256": "3a7c03bb44d56694aeef155439b628db38ed942ca4fd74c74b06a5b52918bc1a"
+    },
+    "test_internal": {
+      "n": 49823,
+      "pos_rate": 0.44457379122092205,
+      "sha256": "da16767dc59288dee0a9293a983277c6313c35ded35be66a93b072ae7ad3769a"
+    },
+    "train": {
+      "n": 323844,
+      "pos_rate": 0.44457516582058026,
+      "sha256": "1336eb96f72badd6b3618888d03a2dd1bb39f9ec79b6a9e45987985969f3a36a"
+    },
+    "validation": {
+      "n": 74733,
+      "pos_rate": 0.444569333493905,
+      "sha256": "8697be812cffad1af37b138ac185b82a14c0d93e55d2c538e4dbd64583b3a840"
+    }
+  }
+}

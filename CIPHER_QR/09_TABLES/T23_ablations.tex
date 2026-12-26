@@ -1,0 +1,33 @@
+% Ablations
+% generated from 07_RESULTS artifacts (booktabs)
+\begin{tabular}{llrlr}
+\toprule
+id & ablation & test\_auc & status & visual\_heldout\_CIS \\
+\midrule
+A00 & Full CIPHER-QR (ciml\_reliability\_aware) & 0.9559 & COMPLETED & 0.2250 \\
+A01 & w/o counterfactual invariance & 0.9682 & COMPLETED (contrastive-only variant) & 0.1980 \\
+A02 & w/o contrastive & 0.9722 & COMPLETED (augmentation variant) & 0.0378 \\
+A03 & w/o decoder reliability & 0.9668 & COMPLETED (λ\_rel=0) & 0.4100 \\
+A04 & single decoder only & NaN & see decoder\_strategies.csv (C3) & NaN \\
+A05 & w/o visual modality & 0.9721 & COMPLETED & NaN \\
+A06 & w/o URL modality & 0.8588 & COMPLETED & NaN \\
+A07 & w/o contextual modality & NaN & NOT\_APPLICABLE (no context in D03) & NaN \\
+A08 & w/o contradiction graph & 0.9708 & COMPLETED & NaN \\
+A09 & concatenation instead of graph & 0.9708 & COMPLETED & NaN \\
+A10 & static fusion instead of progressive & 0.9748 & COMPLETED & NaN \\
+A11 & w/o uncertainty calibration & NaN & see calibrators.csv (none vs temperature/platt/isotonic) & NaN \\
+A12 & w/o selective prediction & 0.9559 & COMPLETED (coverage=1) & NaN \\
+A13 & w/o missing-modality training & 0.9685 & COMPLETED & NaN \\
+A14 & w/o evidence reliability weighting & 0.9668 & COMPLETED & NaN \\
+A15 & w/o quality/risk separation & 0.9591 & COMPLETED & NaN \\
+A16 & metadata-only model & 0.8070 & COMPLETED & NaN \\
+A17 & URL-only model & 0.9709 & COMPLETED & NaN \\
+A18 & visual-only model & 0.8915 & COMPLETED & NaN \\
+A19 & availability-only model & 0.5000 & COMPLETED & NaN \\
+A20 & full evidence, matched compute budget & NaN & see policies.csv budget rows & NaN \\
+A21 & fixed acquisition order & 0.9748 & COMPLETED & NaN \\
+A22 & random acquisition & 0.9748 & COMPLETED & NaN \\
+A23 & different counterfactual loss weights & NaN & NOT\_RUN (variant not trained in profile COLAB\_L4) & NaN \\
+A24 & different risk and cost budgets & NaN & see policies.csv (λ and budget sweeps) & NaN \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,14 @@
+model,configuration
+LogReg,"C=1, standardised"
+MultinomialNB,min-max scaled
+LinearSVM,calibrated (3-fold)
+RandomForest,"300 trees, min leaf 2"
+ExtraTrees,"300 trees, min leaf 2"
+XGBoost,"400 trees, depth 6, lr 0.08"
+LightGBM,"400 trees, 63 leaves, lr 0.05"
+MLP,"(128, 64), early stopping"
+char TF-IDF LR,"char 2–5-grams, 100k features, C=4"
+CharCNN,"emb 32, k=3/5/7, 96 ch"
+CharTransformer,"d=64, 4 heads, 2 layers"
+VisualCNN,"4 conv blocks, width 32"
+CIPHERNet,"6 branches, gated fusion"

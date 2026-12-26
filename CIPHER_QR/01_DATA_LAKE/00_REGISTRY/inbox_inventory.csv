@@ -1,0 +1,18 @@
+item,kind,files,dataset,status
+Excel_All_Features (1).csv,file,1,D01,the source of this dataset (no download exists without a sign-in or a form) (identical to the file of the reported GPU run)
+phreshphish_features (1).csv,file,1,D02,offline copy: used if the download fails
+phreshphish_test_features (1).csv,file,1,D02,offline copy: used if the download fails
+QuishingDataset.zip,file,1,D03,offline copy: used if the download fails
+PhishVN_v3.1.1_open.zip,file,1,D05,used together with the download
+PhiUSIIL_Phishing_URL_Dataset.csv,file,1,D06,offline copy: used if the download fails
+data_legitimate_36400.json,file,1,D14,offline copy: used if the download fails
+data_phishing_37175.json,file,1,D14,offline copy: used if the download fails
+1000 QR Images of Malicious and Benign QR codes 2025,folder,1000,D15,the source of this dataset (no download exists without a sign-in or a form)
+Multi-version QR codes dataset,folder,700,D16,the source of this dataset (no download exists without a sign-in or a form)
+Data sets.rar,archive,714,,unpacked (2 s)
+1000 QR Images of Malicious and Benign QR codes.rar,archive,1000,,unpacked (0 s)
+Excel_Top10_Features.csv,file,1,,"not used: CIC-Trap4Phish: the same 20,000 rows as Excel_All_Features.csv with 10 of its features; D01 is audited on all features"
+PhishVN_v3.0.0_results_bundle.zip,file,1,,"not used: trained models and predictions of another study, not data (third-party pickles are never opened)"
+allbrands.txt,file,1,,"not used: brand / keyword word list of the Ebbu2017 repository: an auxiliary lexicon, not labelled data"
+autres data sets.txt,file,1,,"not used: a note listing Hugging Face datasets: D02, D12 and D13 are downloaded from the Hub"
+keywords.txt,file,1,,"not used: brand / keyword word list of the Ebbu2017 repository: an auxiliary lexicon, not labelled data"

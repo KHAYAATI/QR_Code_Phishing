@@ -1,0 +1,156 @@
+{
+  "visualcnn_in_style": {
+    "CIS": 0.2146428969269971,
+    "CIS_rel": 0.7879593181599782,
+    "pred_spread": 0.2724035264006085,
+    "flip_rate": 0.20086753420086753,
+    "confidence_instability": 0.09525374307596686,
+    "auc_on_twins": 0.6487568470273881,
+    "auc_on_parents": 0.870869739478958,
+    "n": 2997
+  },
+  "visualcnn_in_style_cis_by_factor": {
+    "z_generator": {
+      "segno": 0.21464291214942932
+    },
+    "z_error": {
+      "L": 0.20837239921092987,
+      "M": 0.21489807963371277,
+      "Q": 0.2207559049129486
+    },
+    "z_module_px": {
+      "8": 0.21312817931175232,
+      "3": 0.22016794979572296,
+      "5": 0.21070875227451324
+    },
+    "z_jpeg_quality": {
+      "60": 0.2304176688194275,
+      "None": 0.2039860486984253,
+      "30": 0.20963847637176514
+    }
+  },
+  "visualcnn_heldout_style": {
+    "CIS": 0.235213730640531,
+    "CIS_rel": 0.8634753512500989,
+    "pred_spread": 0.2724035264006085,
+    "flip_rate": 0.21621621621621623,
+    "confidence_instability": 0.0920313677697768,
+    "auc_on_twins": 0.6025330661322645,
+    "auc_on_parents": 0.870869739478958,
+    "n": 999
+  },
+  "visualcnn_heldout_style_cis_by_factor": {
+    "z_generator": {
+      "qrcode": 0.2352137267589569
+    },
+    "z_error": {
+      "H": 0.2352137267589569
+    },
+    "z_module_px": {
+      "3": 0.2538570165634155,
+      "8": 0.22612693905830383,
+      "5": 0.22511383891105652
+    },
+    "z_jpeg_quality": {
+      "30": 0.22166645526885986,
+      "None": 0.2561798691749573,
+      "60": 0.2272157222032547
+    }
+  },
+  "metadata_only": {
+    "auc": 0.809811623246493,
+    "coef_std_lr": {
+      "size": 0.0,
+      "version": 0.0,
+      "dark_ratio": 0.589,
+      "data_dark_ratio": -1.115,
+      "data_dark_std": -0.117,
+      "h_transitions": -0.774,
+      "v_transitions": 1.483,
+      "zigzag_density_right": 0.599,
+      "zigzag_density_mid": 0.348,
+      "zigzag_density_left": 0.579,
+      "zigzag_density_std": -1.008,
+      "zigzag_density_trend": -0.135
+    }
+  },
+  "metadata_plus_mask": {
+    "auc": 0.8153947895791583,
+    "coef_std_lr": {
+      "size": 0.0,
+      "version": 0.0,
+      "dark_ratio": 0.068,
+      "data_dark_ratio": 0.045,
+      "data_dark_std": -0.138,
+      "h_transitions": -1.223,
+      "v_transitions": 0.443,
+      "zigzag_density_right": 0.228,
+      "zigzag_density_mid": 0.321,
+      "zigzag_density_left": 0.513,
+      "zigzag_density_std": -1.165,
+      "zigzag_density_trend": -0.394,
+      "mask0": -0.47,
+      "mask1": 0.0,
+      "mask2": 0.716,
+      "mask3": 0.17,
+      "mask4": -0.555,
+      "mask5": 0.117,
+      "mask6": 0.067,
+      "mask7": 0.095,
+      "mask8": 0.0
+    }
+  },
+  "mask_only_auc": 0.656871743486974,
+  "length_only": {
+    "auc": 0.7672645290581162
+  },
+  "N1_length_leakage_probe": {
+    "r2_log_length": 0.9475544293259123,
+    "spearman": 0.9780667143269057
+  },
+  "length_matched_binned": {
+    "n": 420,
+    "visualcnn_auc": 0.6876190476190476,
+    "pixel_lgbm_auc": 0.7321088435374149,
+    "url_tfidf_auc": 0.9492063492063492,
+    "length_only_auc": 0.5040136054421769
+  },
+  "length_matched_exact": {
+    "n": 364,
+    "visualcnn_auc": 0.6549027895181742,
+    "pixel_lgbm_auc": 0.6972889747615022,
+    "url_tfidf_auc": 0.9432133800265668,
+    "length_only_auc": 0.5
+  },
+  "label_permutation_pixelLR": {
+    "observed": 0.854629258517034,
+    "null_mean": 0.4845701402805611,
+    "null_std": 0.040792447738211654,
+    "p": 0.047619047619047616
+  },
+  "N2_canonical_rerender": {
+    "CIS": 0.16035037785147627,
+    "CIS_rel": 0.5878367861402443,
+    "pred_spread": 0.27278044115670635,
+    "flip_rate": 0.14333333333333334,
+    "confidence_instability": 0.11168846517180403,
+    "auc_orig": 0.8614894943019944,
+    "auc_canonical": 0.7254829950142451,
+    "n": 600
+  },
+  "generator_predictability": {
+    "accuracy": 0.9891666666666666,
+    "chance": 0.5
+  },
+  "C9_conditional_visual_utility": {
+    "auc_payload": 0.9487895791583165,
+    "auc_payload_plus_visual": 0.9510981963927856,
+    "delta_auc": {
+      "diff": 0.002308617234469068,
+      "lo": -0.00157359261952133,
+      "hi": 0.008773991432064742,
+      "p_bootstrap": 0.584
+    },
+    "delta_nll_bits": 0.005885294359365514
+  }
+}

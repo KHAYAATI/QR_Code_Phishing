@@ -1,0 +1,24 @@
+% Datasets
+% generated from 07_RESULTS artifacts (booktabs)
+\begin{tabular}{llllllll}
+\toprule
+dataset\_id & name & status & license & redistribution & peer\_review\_status & real\_or\_synthetic & role \\
+\midrule
+D01 & CIC-Trap4Phish 2025 & active & UNKNOWN (not stated on page) & not allowed (licence unknown): local use only, cite the source & preprint & QR images generated from URL lists; Excel subset: benign files generated (see N21) & attachment-feature tables: N21 provenance-shortcut audit only (the tables hold no QR image and no URL) \\
+D02 & PhreshPhish & active & CC BY 4.0 (dataset card) & allowed with attribution & preprint & real & URL-branch training + temporal external test (original train/test split preserved) \\
+D03 & Trad \& Chehab Quishing Dataset & active & CC BY 4.0 (repository LICENSE) & allowed with attribution & peer\_reviewed & synthetic renders of real PhishStorm URLs & development corpus for the visual shortcut audit (decodable offline) \\
+D04 & PhishVN QR study & cited\_only & CC BY 4.0 & allowed with attribution & data\_record & synthetic sweep (images not included) + real prevalence logs & external decoder-robustness reference (C3); benchmark URLs are hashed \\
+D05 & PhishVN URL dataset & active & CC BY 4.0 & allowed with attribution & data\_record & real & geographic + temporal external URL test; gold/silver tiers preserved \\
+D06 & PhiUSIIL Phishing URL & active & CC BY 4.0 & allowed with attribution & peer\_reviewed & real & supplementary URL baselines (after overlap audit) \\
+D07 & PhishTank archived snapshots & withdrawn & PhishTank terms of use (API key required for feed) & not allowed (publisher terms of use): local use only & not\_applicable & real & withdrawn in v1.6 (was: optional temporal positives) \\
+D08 & B-PhishQR artifacts & cited\_only & UNKNOWN & not allowed (licence unknown): local use only, cite the source & peer\_reviewed & n/a & related-work comparison of cryptographic verification (NOT a labelled classification dataset) \\
+D09 & ADAPT-PHISH artifacts & cited\_only & UNKNOWN & not allowed (licence unknown): local use only, cite the source & peer\_reviewed & real & prior work of the authors (cited); no data are taken from it \\
+D10 & Quishing awareness survey (Binus) & cited\_only & UNKNOWN (check record) & not allowed (licence unknown): local use only, cite the source & data\_record & real & context only (human factors); not used for detector training \\
+D11 & CF-QRBench (this work) & generated & CC BY 4.0 (manifests only) & allowed (CC BY 4.0, manifests only) & this\_work & synthetic counterfactual renders of labelled payloads & counterfactual benchmark (C1) \\
+D12 & Federated Phishing URLs (flwrlabs) & active & Apache-2.0 (dataset card) & allowed with attribution & data\_record & real (aggregated public URL lists) & external validation (cross-source, large); labels 1 = phishing/malicious, 0 = benign \\
+D13 & Web page phishing detection (Hannousse \& Yahiouche) & active & CC BY 4.0 (Hugging Face mirror) & allowed with attribution & peer\_reviewed & real & small, peer-reviewed external test (zero-shot) \\
+D14 & Ebbu2017 phishing URL dataset (Sahingoz et al.) & active & public GitHub repository (no licence file; research use, cite the paper) & not allowed (no licence = all rights reserved): local use only, cite the paper & peer\_reviewed & real & external test (zero-shot); development fallback where Hugging Face and UCI are unreachable; N19 example: legitimate URLs carry a scheme, phishing URLs mostly do not (formatting shortcut) \\
+D15 & 1000 Images of Malicious and Benign QR codes 2025 (Galadima) & active & CC BY 4.0 & allowed with attribution & data\_record & real URLs; QR images rendered by the publisher & public real-QR image set: E36 shortcut audit and transfer test of the Track B detector (supplementary) \\
+D16 & Multi-version Benign \& Malicious QR codes (Kaggle, samahsadiq) & active & UNKNOWN (not stated on the Kaggle page, checked 2026-12-17) & not allowed (licence unknown): local use only, cite the source & data\_record & real URLs; QR images rendered by the publisher at chosen versions & public real-QR set with the same URLs at several versions: E36 version probe and transfer test (supplementary) \\
+\bottomrule
+\end{tabular}

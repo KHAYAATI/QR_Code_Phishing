@@ -1,0 +1,58 @@
+{
+ "preregistered": {
+  "leak_auc": 0.7,
+  "leak_ci_lo": 0.6,
+  "transfer_auc": 0.8,
+  "transfer_ci_lo": 0.7
+ },
+ "datasets": {
+  "D15": {
+   "name": "D15 Galadima 2025 (1,000 QR images)",
+   "n_images": 1000,
+   "n_evaluated": 890,
+   "n_domain_disjoint": 488,
+   "decode_rate": 1.0,
+   "H36a": "LABEL_LEAKY",
+   "H36a_best_auc": 0.8105519999999999,
+   "H36b": "TRANSFERS",
+   "seeds_used": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+   ],
+   "full_auc_all": 0.9676502208793393,
+   "image_only_auc_all": 0.7423278185681311,
+   "full_auc_domain_disjoint": 0.9432141819238593,
+   "full_auc_domain_disjoint_ci": [
+    0.9236217295150182,
+    0.9605028136111042
+   ]
+  },
+  "D16": {
+   "name": "D16 multi-version QR (700 images)",
+   "n_images": 700,
+   "n_evaluated": 700,
+   "n_domain_disjoint": 497,
+   "decode_rate": 1.0,
+   "H36a": "NO_LEAK_DETECTED",
+   "H36a_best_auc": 0.5138204081632654,
+   "H36b": "TRANSFERS",
+   "seeds_used": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+   ],
+   "full_auc_all": 0.9515510204081633,
+   "image_only_auc_all": 0.5093428571428571,
+   "full_auc_domain_disjoint": 0.9375545089830803,
+   "full_auc_domain_disjoint_ci": [
+    0.8403023097011884,
+    0.9992696474953617
+   ]
+  }
+ }
+}

@@ -1,0 +1,26 @@
+id,ablation,test_auc,status,visual_heldout_CIS
+A00,Full CIPHER-QR (ciml_reliability_aware),0.9558733466933867,COMPLETED,0.2250472265119488
+A01,w/o counterfactual invariance,0.9681531062124248,COMPLETED (contrastive-only variant),0.1979546473358754
+A02,w/o contrastive,0.972236472945892,COMPLETED (augmentation variant),0.0377628802775859
+A03,w/o decoder reliability,0.9667911823647296,COMPLETED (λ_rel=0),0.4099606136100607
+A04,single decoder only,,see decoder_strategies.csv (C3),
+A05,w/o visual modality,0.9720761523046092,COMPLETED,
+A06,w/o URL modality,0.8587975951903808,COMPLETED,
+A07,w/o contextual modality,,NOT_APPLICABLE (no context in D03),
+A08,w/o contradiction graph,0.9707935871743488,COMPLETED,
+A09,concatenation instead of graph,0.9707935871743488,COMPLETED,
+A10,static fusion instead of progressive,0.9747735470941884,COMPLETED,
+A11,w/o uncertainty calibration,,see calibrators.csv (none vs temperature/platt/isotonic),
+A12,w/o selective prediction,0.9558733466933867,COMPLETED (coverage=1),
+A13,w/o missing-modality training,0.9685162324649298,COMPLETED,
+A14,w/o evidence reliability weighting,0.9667911823647296,COMPLETED,
+A15,w/o quality/risk separation,0.959135871743487,COMPLETED,
+A16,metadata-only model,0.8069779559118235,COMPLETED,
+A17,URL-only model,0.970865731462926,COMPLETED,
+A18,visual-only model,0.8915230460921844,COMPLETED,
+A19,availability-only model,0.5,COMPLETED,
+A20,"full evidence, matched compute budget",,see policies.csv budget rows,
+A21,fixed acquisition order,0.9747735470941884,COMPLETED,
+A22,random acquisition,0.9747735470941884,COMPLETED,
+A23,different counterfactual loss weights,,NOT_RUN (variant not trained in profile COLAB_L4),
+A24,different risk and cost budgets,,see policies.csv (λ and budget sweeps),

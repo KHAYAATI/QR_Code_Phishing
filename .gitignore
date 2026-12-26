@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# raw and derived third-party data are never committed
+DATA_INBOX/
+DATA_INBOX_UNPACKED/
+CIPHER_QR/01_DATA_LAKE/0[1-5]_*/
+CIPHER_QR/01_DATA_LAKE/07_*/
